@@ -30,7 +30,7 @@
 ### Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,kotlin,c,cpp,php,bash,linux,git,github,docker,postgres,mysql,sqlite,mongodb,redis,neo4j,pytorch,scikitlearn,html,css&perline=11" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,kotlin,c,cpp,php,bash,linux,git,github,docker,postgres,mysql,sqlite,mongodb,redis,pytorch,scikitlearn,html,css&perline=11" alt="Tech Stack" />
 </p>
 
 ---
