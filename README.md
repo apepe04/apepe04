@@ -20,17 +20,16 @@
 
 ### About Me
 
-- **Education**: MSc in Artificial Intelligence and Data Engineering (AIDE) at the University of Pisa ([@Unipisa](https://github.com/Unipisa)).
 - **What I Build**: AI solutions, distributed systems, and full-stack web applications.
-- **Interests**: Machine Learning, Deep Learning, polyglot database architectures, and network protocol performance (HTTP/3).
-- **Ask me about**: Python, FastAPI, React, MongoDB, Redis, Neo4j, and Linux systems.
+- **Interests**: Machine Learning, Deep Learning, polyglot database architectures, and network protocol performance.
+
 
 ---
 
 ### Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,kotlin,c,cpp,php,bash,linux,git,github,docker,postgres,mysql,sqlite,mongodb,redis,pytorch,scikitlearn,html,css&perline=11" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,kotlin,c,cpp,php,bash,linux,git,github,docker,postgres,mysql,sqlite,mongodb,redis,html,css,tailwind,vite,cooja,raspberry,&perline=11" alt="Tech Stack" />
 </p>
 
 ---
@@ -39,6 +38,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[TaxiTraffix](https://github.com/martiaco02/TaxiTraffic)** | Cloud Computing project woth hadoop e spark
 | **[General-Purpose-AI](https://github.com/apepe04/General-Purpose-AI)** | AI-powered application for diagnosing everyday home issues and finding the right specialist | `JavaScript` `AI` `Web App` |
 | **[Evalutation-of-Energy-Consumption-of-versions-of-HTTP-3](https://github.com/apepe04/Evalutation-of-Energy-Consumption-of-versions-of-HTTP-3)** | Comparative energy consumption benchmark across HTTP/3 implementations | `Python` `Networking` `HTTP/3` |
 | **[HeartMusic](https://github.com/apepe04/HeartMusic)** | Mobile and social sensing system for biometric-driven music recommendation | `Kotlin` `Flask` `PostgreSQL` `Docker` |
