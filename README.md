@@ -1,5 +1,4 @@
 <div align="center">
-  <h1>Hi, I'm Antonio Pepe</h1>
   <p>
     Computer Engineer | MSc in Artificial Intelligence & Data Engineering @ <b>Università di Pisa</b>
   </p>
